@@ -31,3 +31,7 @@
 - 文档使用github wiki功能
 - 成员之间的沟通，包括指出问题，商讨细节，确认进度，安排任务等使用github discussions功能
 - 开发过程使用git管理
+
+
+如何使用discussions功能：<https://docs.github.com/zh/discussions/quickstart>  
+如何使用wiki功能：<https://docs.github.com/zh/communities/documenting-your-project-with-wikis/about-wikis> <https://blog.csdn.net/Pieces_thinking/article/details/120635140>
