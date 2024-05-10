@@ -32,6 +32,27 @@
 - 成员之间的沟通，包括指出问题，商讨细节，确认进度，安排任务等使用github discussions功能
 - 开发过程使用git管理
 
+# 软工课设中期提交材料
+
+1.汇报PPT  
+2.分工进度
+   1）组员分工具体内容
+   2）每个人的具体进度，占总进度的百分比，组员个人填写
+   3）组长汇报总结各成员在总体项目中完成的工作量占比   
+3.过程文档  
+   在整个软件工程设计开发过程中产生的所有文档，包括：
+   如 可行性论证
+        开发计划
+        需求分析
+        概要设计
+        详细设计
+        周会纪要  测试计划  等等
+4.问题及解决方案总结
+打包命名：组号+组长名
+发送邮箱：[xj2018@ustb.edu.cn](mailto:xj2018@ustb.edu.cn)
+中期考核时间：5月24日
+材料提交截至：5月28日
+
 
 如何使用discussions功能：<https://docs.github.com/zh/discussions/quickstart>  
 如何使用wiki功能：<https://docs.github.com/zh/communities/documenting-your-project-with-wikis/about-wikis> <https://blog.csdn.net/Pieces_thinking/article/details/120635140>
